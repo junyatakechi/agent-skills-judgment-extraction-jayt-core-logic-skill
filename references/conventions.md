@@ -2,11 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "3.6.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-18"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.1"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -25,7 +20,7 @@ sources:
 設計文書を写す判断。
 
 - （知見）設計文書の 1-4 と 6-9 を写した。（出典：S1）
-- （知見）判断ファイルの形が取り決めに合わない理由の言い回しは、設計文書の 6-9 を写した。（出典：S2）
+- （知見）判断ファイルの形が取り決めに合わない理由の言い回しは、設計文書の 6-9 を写した。（出典：S1）
 
 ### 1. 取り決めと事実は取り決めファイルに、判断は判断ファイルに置く
 

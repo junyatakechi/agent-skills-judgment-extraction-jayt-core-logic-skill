@@ -2,16 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "4.0.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-20"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
-    version: "6.0.1"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-22"
-  S3:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.1"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -30,8 +20,8 @@ SKILL.md に文を足すとき、入れるか、どの定型文を写し、front
 設計文書を写す判断。スキルのバージョンをいつ上げるかは、この判断では答えない（→ [依存の宣言とバージョン](dependencies.md)）。
 
 - （知見）設計文書の 3-5 を写した。（出典：S1）
-- （知見）答え方2は、設計文書の 3-5 を写した。（出典：S2）
-- （知見）「バージョン」「先頭」の言葉と、バージョンを題名から切り離す理由は、設計文書の 3-5 を写した。（出典：S3）
+- （知見）答え方2は、設計文書の 3-5 を写した。（出典：S1）
+- （知見）「バージョン」「先頭」の言葉と、バージョンを題名から切り離す理由は、設計文書の 3-5 を写した。（出典：S1）
 
 ### 1. 文を消したら実行するAIエージェントの行動が変わるかで、入れるかを決める
 

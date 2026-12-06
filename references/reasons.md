@@ -2,11 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "5.0.1"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-22"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.1"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -25,7 +20,7 @@ sources:
 設計文書を写す判断。出典を frontmatter にどう書くかは、この判断では答えない（→ [出典の書き方](sources.md)）。
 
 - （知見）設計文書の 4-7 を写した。（出典：S1）
-- （知見）「先頭」の言葉と、git の日付で補わない理由の言い回しは、設計文書の 4-7 を写した。（出典：S2）
+- （知見）「先頭」の言葉と、git の日付で補わない理由の言い回しは、設計文書の 4-7 を写した。（出典：S1）
 
 ### 1. 理由は、原因・根拠・知見のどれかで書き方を変える
 

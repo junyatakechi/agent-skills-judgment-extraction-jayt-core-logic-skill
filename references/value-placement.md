@@ -2,21 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "3.6.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-18"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
-    version: "5.0.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-22"
-  S3:
-    name: "人の判断を切り出すAgent Skillsの設計"
-    version: "7.0.1"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-25"
-  S4:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.2"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -35,9 +20,9 @@ sources:
 設計文書を写す判断。
 
 - （知見）設計文書の 1-4・1-5・3-1 を写した。（出典：S1）
-- （知見）答え方7は、設計文書の 3-1 の出典の置き場を写した。（出典：S2）
-- （知見）「バージョン」の言葉は、設計文書の 3-1 を写した。（出典：S3）
-- （知見）判断定数・公知の事実・対象の値の例は、設計文書の 3-1 を写した。（出典：S4）
+- （知見）答え方7は、設計文書の 3-1 の出典の置き場を写した。（出典：S1）
+- （知見）「バージョン」の言葉は、設計文書の 3-1 を写した。（出典：S1）
+- （知見）判断定数・公知の事実・対象の値の例は、設計文書の 3-1 を写した。（出典：S1）
 
 ### 1. 誰が決めた値かで、置き場所を決める
 

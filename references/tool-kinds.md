@@ -2,11 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "3.6.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-18"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.2"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -25,7 +20,7 @@ sources:
 設計文書を写す判断。`judge.py` の決まりは、この判断では答えない（→ [判断に使う道具の作り方](judge-tool.md)）。
 
 - （知見）設計文書の 1-3 と 5-3 の道具の表を写した。（出典：S1）
-- （知見）道具で強制できる判断の例は、設計文書の 5-3 を写した。（出典：S2）
+- （知見）道具で強制できる判断の例は、設計文書の 5-3 を写した。（出典：S1）
 
 ### 1. 誰が使うかで分ける
 

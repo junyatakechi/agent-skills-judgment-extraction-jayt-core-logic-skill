@@ -2,21 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "4.0.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-20"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
-    version: "6.0.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-22"
-  S3:
-    name: "人の判断を切り出すAgent Skillsの設計"
-    version: "7.0.1"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-25"
-  S4:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.2"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -35,9 +20,9 @@ sources:
 設計文書を写す判断。5つの表の書き方は、この判断では答えない（→ [5つの表](app-tables.md)）。
 
 - （知見）設計文書の 6-1・6-2・6-3 を写した。（出典：S1）
-- （知見）metadata のキーは、設計文書の 6-1 を写した。（出典：S2）
-- （知見）要求に書かない方法と、手順に書くことの言い回しは、設計文書の 6-3 を写した。（出典：S3）
-- （知見）打ち手の見出しの例は、設計文書の 6-3 を写した。（出典：S4）
+- （知見）metadata のキーは、設計文書の 6-1 を写した。（出典：S1）
+- （知見）要求に書かない方法と、手順に書くことの言い回しは、設計文書の 6-3 を写した。（出典：S1）
+- （知見）打ち手の見出しの例は、設計文書の 6-3 を写した。（出典：S1）
 
 ### 1. フォルダと章を、決まった型で置く
 

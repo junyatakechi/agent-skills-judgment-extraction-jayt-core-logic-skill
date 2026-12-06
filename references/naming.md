@@ -2,16 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "3.6.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-18"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
-    version: "6.0.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-22"
-  S3:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.0"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -30,8 +20,8 @@ sources:
 設計文書を写す判断。
 
 - （知見）設計文書の 3-2 を写した。（出典：S1）
-- （知見）作成者の書き方は、設計文書の 3-2 を写した。（出典：S2）
-- （知見）アプリケーションスキルの名前と、答え方3〜5は、設計文書の 3-2 を写した。（出典：S3）
+- （知見）作成者の書き方は、設計文書の 3-2 を写した。（出典：S1）
+- （知見）アプリケーションスキルの名前と、答え方3〜5は、設計文書の 3-2 を写した。（出典：S1）
 
 ### 1. 種類ごとの形で名付ける
 

@@ -2,16 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "3.6.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-18"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
-    version: "7.0.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-25"
-  S3:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.1"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -30,8 +20,8 @@ description を書くとき、何をどの形で書くか
 設計文書を写す判断。
 
 - （知見）設計文書の 3-4 を写した。（出典：S1）
-- （知見）答え方3の文脈と種類は、設計文書の 3-4 を写した。（出典：S2）
-- （知見）答え方3の理由の言い回しは、設計文書の 3-4 を写した。（出典：S3）
+- （知見）答え方3の文脈と種類は、設計文書の 3-4 を写した。（出典：S1）
+- （知見）答え方3の理由の言い回しは、設計文書の 3-4 を写した。（出典：S1）
 
 ### 1. 文脈・種類・使う場面の3項目を、引用符で囲んだ1行に書く
 

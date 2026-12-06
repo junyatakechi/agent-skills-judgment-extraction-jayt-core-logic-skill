@@ -2,11 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "3.6.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-18"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.1"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -25,7 +20,7 @@ sources:
 設計文書を写す判断。
 
 - （知見）設計文書の 1-1・1-2・2-1 を写した。（出典：S1）
-- （知見）generic-logic の使い方の言い回しは、設計文書の 1-2 を写した。（出典：S2）
+- （知見）generic-logic の使い方の言い回しは、設計文書の 1-2 を写した。（出典：S1）
 
 ### 1. 判断を持つならロジックスキル、外部に判断を委ねて実行するならアプリケーションスキル
 

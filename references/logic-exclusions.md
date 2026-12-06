@@ -2,11 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "3.6.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-18"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.2"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -25,7 +20,7 @@ sources:
 設計文書を写す判断。
 
 - （知見）設計文書の 5-4 を写した。（出典：S1）
-- （知見）対象の値の例は、設計文書の 5-4 を写した。（出典：S2）
+- （知見）対象の値の例は、設計文書の 5-4 を写した。（出典：S1）
 
 ### 1. 対象の値を書かない
 

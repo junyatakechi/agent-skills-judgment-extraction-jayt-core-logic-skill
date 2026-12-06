@@ -2,16 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "3.6.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-18"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
-    version: "5.0.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-22"
-  S3:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.1"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -30,8 +20,8 @@ sources:
 設計文書を写す判断。理由の種類と文末の印は、この判断では答えない（→ [理由の書き方](reasons.md)）。出典の書き方は、この判断では答えない（→ [出典の書き方](sources.md)）。
 
 - （知見）設計文書の 4章のうち、理由の書き方（4-7）を除いた所を写した。（出典：S1）
-- （知見）答え方9は、設計文書の 4章の冒頭と 4-1 の frontmatter の決まりを写した。（出典：S2）
-- （知見）「先頭」の言葉と、判断定数を名前で指す理由とリンクの理由の言い回しは、設計文書の 4-3〜4-5 を写した。（出典：S3）
+- （知見）答え方9は、設計文書の 4章の冒頭と 4-1 の frontmatter の決まりを写した。（出典：S1）
+- （知見）「先頭」の言葉と、判断定数を名前で指す理由とリンクの理由の言い回しは、設計文書の 4-3〜4-5 を写した。（出典：S1）
 
 ### 1. 章は【判断ファイルの章】の順で並べ、中身が無くても省かない
 

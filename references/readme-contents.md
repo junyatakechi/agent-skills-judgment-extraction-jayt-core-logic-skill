@@ -2,11 +2,6 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "3.6.0"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-18"
-  S2:
-    name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.1"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
     checked: "2026-11-25"
@@ -25,7 +20,7 @@ README を書くとき、どの章に何を書き、何を書かないか
 設計文書を写す判断。
 
 - （知見）設計文書の 3-3 を写した。（出典：S1）
-- （知見）答え方4の理由の言い回しは、設計文書の 3-3 を写した。（出典：S2）
+- （知見）答え方4の理由の言い回しは、設計文書の 3-3 を写した。（出典：S1）
 
 ### 1. README は人が読み、AIエージェントが読むことは書かない
 
