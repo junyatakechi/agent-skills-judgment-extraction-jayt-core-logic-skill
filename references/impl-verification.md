@@ -14,7 +14,7 @@
 
 ### 1. 計算で型を確かめてから、設計文書の章と見比べる
 
-スキルを作った・直したあとは、まず計算で型を確かめる。判断ファイルには `judgment-file`・`reasons`・`sources`・`impl-judgment-details`・`impl-source-versions`・`impl-legacy-migration`、ロジックスキルには `logic-skill-shape`、アプリケーションスキルには `app-skill-shape`・`impl-procedure-copies`・`impl-material-shape`・`impl-table-links` を流し、DBを読むアプリケーションスキルには `impl-db-values` も流し、題材にした記録から作ったときは `impl-example-values` も流す。`問題` が空になるまで直す。材料は、確かめるスキルのフォルダを呼び出し側がまとめて作る。`impl-procedure-copies` には、依存するロジックスキルの `references/` も `判断先のファイル` として足す。`impl-db-values` が返す `確かめるDB` と `そのほかのDB` は、`問題` ではないので、DBごとに [DBに置いた値の見分け方](impl-db-values.md) の答え方1〜4を当てはめ、移すDBがあれば指示者に示す。
+スキルを作った・直したあとは、まず計算で型を確かめる。索引の「計算」が ○ の判断のうち、「扱うこと」が作った・直した所に当たり、「求める材料」の必須の材料がそろうものを、すべて流す。流す計算を、この判断に名前で並べない。`問題` が空になるまで直す。材料は、確かめるスキルのフォルダを呼び出し側がまとめて作り、必須でない材料も、取れるものは渡す。`impl-db-values` が返す `確かめるDB` と `そのほかのDB` は、`問題` ではないので、DBごとに [DBに置いた値の見分け方](impl-db-values.md) の答え方1〜4を当てはめ、移すDBがあれば指示者に示す。
 
 ```bash
 python -I -c "import json,os,sys; d=sys.argv[1]; f={os.path.relpath(os.path.join(r,n),d).replace(os.sep,'/'): open(os.path.join(r,n),encoding='utf-8').read() for r,_,ns in os.walk(d) if '.git' not in r and '__pycache__' not in r for n in ns if n.endswith(('.md','.py')) or n=='LICENSE'}; json.dump({'ファイル': f, '種類': sys.argv[2]}, open(sys.argv[3],'w',encoding='utf-8'), ensure_ascii=False)" <スキルのフォルダ> <core-logic|generic-logic|app> <材料.json>
@@ -24,6 +24,8 @@ python -I -c "import json,os,sys; d=sys.argv[1]; f={os.path.relpath(os.path.join
 
 1. （原因）型を目で確かめただけで終えたら、指示者に見直しを頼まれるまで、未決の指し方・手順のIDの書き方・却下した案の理由の抜けなど5か所のずれに気づかなかった。計算で確かめると、目で確かめたあとのファイルにもずれが見つかった。（発生日：2026-10-28）
 2. （原因）コンディションのアプリを型に合わせて直し、型の計算はすべて通ったが、判断定数・判断の定義・記録の語彙を置いたDBが4つ残っていて、指示者に1つずつ指摘されるまで気づかなかった。（発生日：2026-11-19）
+3. （原因）計算のある判断を足すたびに、流す計算の一覧と索引の「依存する判断」の両方に足していて、依存する判断が15まで増えた。（発生日：2026-12-06）
+4. （根拠）指示者が、流す計算を名前で並べず、索引の「計算」の列から選ぶ推奨案を採った。（決定日：2026-12-06）
 
 ### 2. 題材から切り出したときは、理由ごとに題材の書いてある所を確かめる
 
@@ -53,7 +55,7 @@ python -I -c "import json,os,sys; d=sys.argv[1]; f={os.path.relpath(os.path.join
 
 ## 計算
 
-なし。計算そのものは、依存する判断（判断ファイルの形・理由の書き方・ロジックスキルの型・アプリケーションスキルの型）が持つ。
+なし。計算そのものは、索引の「計算」が ○ の判断が持つ。
 
 ## 道具
 
