@@ -16,10 +16,6 @@
 
 スキルを作った・直したあとは、まず計算で型を確かめる。索引の「計算」が ○ の判断のうち、「扱うこと」が作った・直した所に当たり、「求める材料」の必須の材料がそろうものを、すべて流す。流す計算を、この判断に名前で並べない。`問題` が空になるまで直す。材料は、確かめるスキルのフォルダを呼び出し側がまとめて作り、必須でない材料も、取れるものは渡す。`impl-db-values` が返す `確かめるDB` と `そのほかのDB` は、`問題` ではないので、DBごとに [DBに置いた値の見分け方](impl-db-values.md) の答え方1〜4を当てはめ、移すDBがあれば指示者に示す。
 
-```bash
-python -I -c "import json,os,sys; d=sys.argv[1]; f={os.path.relpath(os.path.join(r,n),d).replace(os.sep,'/'): open(os.path.join(r,n),encoding='utf-8').read() for r,_,ns in os.walk(d) if '.git' not in r and '__pycache__' not in r for n in ns if n.endswith(('.md','.py')) or n=='LICENSE'}; json.dump({'ファイル': f, '種類': sys.argv[2]}, open(sys.argv[3],'w',encoding='utf-8'), ensure_ascii=False)" <スキルのフォルダ> <core-logic|generic-logic|app> <材料.json>
-```
-
 そのあと、計算では確かめられない中身（答え方の書き方・手順の組み方・理由の種類の選び方）を、写す判断ごとに設計文書の章と1つずつ見比べる。理由が答え方を言い直していないかは、[答え方を言い直す理由](impl-reason-restatement.md) を、理由ごとに当てはめる。ロジックスキルを作った・直したときは、[ロジックスキルとアプリの境目](impl-logic-app-boundary.md) を、答え方ごとに当てはめる。確かめたことと、確かめていないことを、指示者に伝える。
 
 1. （原因）型を目で確かめただけで終えたら、指示者に見直しを頼まれるまで、未決の指し方・手順のIDの書き方・却下した案の理由の抜けなど5か所のずれに気づかなかった。計算で確かめると、目で確かめたあとのファイルにもずれが見つかった。（発生日：2026-10-28）
