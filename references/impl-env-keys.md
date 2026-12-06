@@ -1,7 +1,7 @@
 ---
 sources:
   S1:
-    name: "AgentスキルのOS非依存の実装"
+    name: "AgentスキルのOS非依存の実装の仕方"
     url: "https://app.notion.com/p/42df2fd6925e8147a3f3c3d77842b067"
     checked: "2026-12-06"
 ---
