@@ -16,6 +16,7 @@ judgments/_common.py だけが持つ。頼まれた判断と、その依存先�
   logic-skill-shape      ロジックスキルの型            → JSON（ファイルごとの問題）
   app-skill-shape        アプリケーションスキルの型    → JSON（ファイルごとの問題）
   impl-judgment-details  判断ファイルの細かな書き方    → JSON（ファイルごとの問題）
+  impl-source-versions   出典のバージョン違い          → JSON（ファイルごとの問題）
   impl-example-values    例に使う値                    → JSON（ファイルごとの問題）
   impl-dependency-graph  依存関係の図                  → JSON（Mermaid の flowchart と循環）
   impl-table-links       表のファイル名のリンク        → JSON（ファイルごとの問題）

@@ -2,7 +2,7 @@
 import posixpath
 import re
 
-from _common import judgment_files, judgment_frontmatter, need, problem, section, strip_inline, val, words
+from _common import judgment_files, need, problem, section, strip_inline, val, words
 
 
 def judge(m):
@@ -20,13 +20,6 @@ def judge(m):
             line = line.strip()
             if typed.match(line) and line.endswith(ending):
                 problem(out, path, f"ほかの理由を指すだけの項目に種類が付いている: {line[:40]}")
-        seen = {}
-        for sid, src in ((judgment_frontmatter(text) or {}).get(val("sources", "出典を置くキー"), {}) or {}).items():
-            key = (src.get("name"), src.get("url"), src.get("version"))
-            if key in seen:
-                problem(out, path, f"出典 {sid} が、{seen[key]} と同じ資料の同じバージョン（{src.get('name')} {src.get('version')}）。1つのIDにまとめる")
-            else:
-                seen[key] = sid
     files = need(m, "ファイル")
     for path, text in sorted(files.items()):
         if not path.endswith(".md"):
