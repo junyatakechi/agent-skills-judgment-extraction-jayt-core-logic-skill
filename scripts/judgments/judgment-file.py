@@ -7,7 +7,6 @@ from _common import first_table_header, headings, judgment_files, judgment_front
 def judge(m):
     out = []
     want = words("judgment-file", "判断ファイルの章")
-    banned = words("judgment-file", "使わない見出し")
     const_cols = words("judgment-file", "判断定数の表の列")
     material_cols = words("judgment-file", "求める材料の表の列")
     not_answered = val("judgment-file", "答えない問いの言い回し")
@@ -25,9 +24,6 @@ def judge(m):
         h2 = headings(text, 2)
         if h2 != want:
             problem(out, path, f"章が「{'・'.join(h2)}」。決まりは「{'・'.join(want)}」")
-        for b in banned:
-            if b in h2:
-                problem(out, path, f"使わない見出し「## {b}」がある")
         body = section(text, "答え方と理由")
         nums = re.findall(r"^### (\d+)\. ", body, re.M)
         if not nums or nums[0] != "0" or "### 0. 判断全体" not in body:
