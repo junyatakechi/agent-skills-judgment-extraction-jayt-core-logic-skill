@@ -30,14 +30,15 @@ README には、Claude Code での使い方だけを書かない。Codex での�
 | 章 | 書くこと |
 |---|---|
 | `## 必要なもの` | 1行に「Claude Code か Codex」と書き、それぞれの公式の文書へのリンクを付ける |
-| `## インストール` | Claude Code でクローンするコマンドを1つ書き、Codex では `~/.claude/skills/` を `~/.agents/skills/` に替えると書く。プロジェクトだけで使うときは、Codex では `<プロジェクト>/.agents/skills/` と書き添える |
-| `## セットアップ` | コマンドに `~/.claude/skills/` があれば、Codex では `~/.agents/skills/` に替えると書く |
+| `## インストール` | 「プロジェクトのフォルダで、`.agents/skills/` にクローンする。」と書き、`.agents/skills/<スキル名>` にクローンするコマンドを1つ書く。Claude Code と Codex で分けない。`~/.claude/skills/`・`~/.agents/skills/`・`<プロジェクト>/.claude/skills/` にクローンする手順を書かない |
+| `## セットアップ` | コマンドにスキルの置き場があれば、`.agents/skills/` で書き、Codex 向けに替える文を書かない |
 | `## 使い方` | Codex では、例の `/` を `$` に替えて指名すると書く |
 
 コマンドと頼み方の例は、Claude Code の形で1つだけ書く。Codex の分を別に並べない。
 
 1. （原因）作成者が Codex アプリで `$` を付けて指名し、スキルを呼び出せた。（発生日：2026-11-25）
 2. （知見）Codex は、スキルを `~/.agents/skills/` と `<プロジェクト>/.agents/skills/` から読む。（出典：なし）
+3. （根拠）作成者が、README のインストールを、プロジェクトの `.agents/skills/` に入れる手順にすると決めた。プロジェクトでは `.claude/skills` を `.agents/skills` へのリンクにするので、同じコマンドで Claude Code からも Codex からも読める。（決定日：2026-12-06）
 
 ### 4. どちらのAIエージェントにも当てはまる文では、「Claude」と書かず「AIエージェント」と書く
 
