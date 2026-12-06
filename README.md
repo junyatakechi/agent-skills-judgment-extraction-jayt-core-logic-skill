@@ -10,11 +10,13 @@
 
 ## インストール
 
-プロジェクトのフォルダで、`.agents/skills/` にクローンする。
+プロジェクトのフォルダで、Claude Code では `.claude/skills/` に、Codex では `.agents/skills/` にクローンする。
 
 ```bash
-git clone https://github.com/junyatakechi/agent-skills-judgment-extraction-jayt-core-logic-skill.git .agents/skills/agent-skills-judgment-extraction-jayt-core-logic-skill
+git clone https://github.com/junyatakechi/agent-skills-judgment-extraction-jayt-core-logic-skill.git .claude/skills/agent-skills-judgment-extraction-jayt-core-logic-skill
 ```
+
+Codex では、`.claude/skills/` を `.agents/skills/` に替えてクローンする。
 
 ## セットアップ
 
