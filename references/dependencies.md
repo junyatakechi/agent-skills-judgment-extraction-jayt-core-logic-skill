@@ -2,9 +2,9 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "7.0.1"
+    version: "7.0.2"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-11-25"
+    checked: "2026-12-06"
 ---
 
 # 依存の宣言とバージョン

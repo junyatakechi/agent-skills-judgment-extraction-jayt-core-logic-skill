@@ -22,9 +22,9 @@ def judge(m):
                 problem(out, path, f"ほかの理由を指すだけの項目に種類が付いている: {line[:40]}")
         seen = {}
         for sid, src in ((judgment_frontmatter(text) or {}).get(val("sources", "出典を置くキー"), {}) or {}).items():
-            key = (src.get("name"), src.get("url"))
+            key = (src.get("name"), src.get("url"), src.get("version"))
             if key in seen:
-                problem(out, path, f"出典 {sid} が、{seen[key]} と同じ資料（{src.get('name')}）。1つのIDにまとめる")
+                problem(out, path, f"出典 {sid} が、{seen[key]} と同じ資料の同じバージョン（{src.get('name')} {src.get('version')}）。1つのIDにまとめる")
             else:
                 seen[key] = sid
     files = need(m, "ファイル")
