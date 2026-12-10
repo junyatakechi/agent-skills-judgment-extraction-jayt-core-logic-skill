@@ -2,9 +2,9 @@
 sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
-    version: "7.0.2"
+    version: "7.1.0"
     url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
-    checked: "2026-12-06"
+    checked: "2026-12-11"
 ---
 
 # 名前
@@ -17,7 +17,7 @@ sources:
 
 ### 0. 判断全体
 
-設計文書を写す判断。
+設計文書を写す判断。表に載せた外部スキルの見分け方と読み方は、この判断では答えない（→ [外部スキルとの連携](external-skills.md)）。
 
 - （知見）設計文書の 3-2 を写した。（出典：S1）
 - （知見）作成者の書き方は、設計文書の 3-2 を写した。（出典：S1）
@@ -62,6 +62,12 @@ sources:
 名前がぶつかったら、文脈の名前を足さず、対象を具体的にする（`update-log-app-skill` がぶつかるなら、`update-activity-log-app-skill`）。
 
 1. 答え方4の理由1と同じ。
+
+### 6. `-app-skill`・`-logic-skill` で終わらない名前は、外部スキルとして扱う
+
+名前が `-app-skill`・`-logic-skill` で終わらないスキルは、この設計の型に沿わない外部スキルとして扱う。
+
+1. （知見）名前の形が、外部スキルを見分ける目印になる。設計文書の 3-2 による。（出典：S1）
 
 ## 判断定数
 
