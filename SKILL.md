@@ -2,7 +2,7 @@
 name: agent-skills-judgment-extraction-jayt-core-logic-skill
 description: "文脈: 人の判断を切り出すAgent Skillsの設計。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.46.1"
+  skill-version: "0.47.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "7.0.2"
   design-url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
@@ -57,6 +57,7 @@ metadata:
 | DBに置いた値の見分け方 | アプリケーションスキルが読むDBに、判断定数・判断の定義・取り決め・公知の事実の写しが混ざっていないかを、どう見分け、どこへ移すか | [impl-db-values.md](references/impl-db-values.md) | `value-placement.md`・`impl-material-shape.md` | ○ |
 | 依存関係の図 | 依存関係を人に説明するとき、索引の「依存する判断」から、どんな図を作って見せるか | [impl-dependency-graph.md](references/impl-dependency-graph.md) | `logic-skill-shape.md` | ○ |
 | 設計の言葉 | スキルを作る・直すときや、このスキルの答えを指示者に伝えるとき、人・値・スキルの種類を、どの言葉で呼ぶか | [impl-design-terms.md](references/impl-design-terms.md) | `value-placement.md` | — |
+| 外部スキルとの連携 | アプリケーションスキルが、この設計の型に沿わない外部のスキルを使うとき、どの種類のスキルに相当するとみなし、どの表にどう載せるか | [impl-external-skills.md](references/impl-external-skills.md) | `skill-kinds.md`・`impl-context-and-kind.md`・`app-tables.md` | — |
 
 # このスキルの設計上の決まりごと
 
