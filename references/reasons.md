@@ -3,7 +3,7 @@ sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
     version: "7.0.2"
-    url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
+    url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
     checked: "2026-12-06"
 ---
 
