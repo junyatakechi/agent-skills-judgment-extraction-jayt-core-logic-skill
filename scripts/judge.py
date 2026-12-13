@@ -11,7 +11,7 @@ Usage:
 ファイルがある判断だけ。エントリポイントはこの1本で、失敗の返し方と依存先の読み込みをここと
 judgments/_common.py だけが持つ。頼まれた判断と、その依存先のファイルだけを読み込む。
   judgment-file          判断ファイルの形              → JSON（ファイルごとの問題）
-  reasons                理由の書き方                  → JSON（ファイルごとの問題）
+  reasons                理由の書き方                  → JSON（ファイルごとの問題と、確かめる所）
   sources                出典の書き方                  → JSON（ファイルごとの問題）
   logic-skill-shape      ロジックスキルの型            → JSON（ファイルごとの問題）
   app-skill-shape        アプリケーションスキルの型    → JSON（ファイルごとの問題）

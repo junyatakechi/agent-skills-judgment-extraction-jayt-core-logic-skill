@@ -20,7 +20,7 @@ _values = {}
 
 
 def values(name):
-    """references/<name>.md の「## 判断定数」の表（| 名前 | 値 | 単位 | 理由 |）を {名前: 値} で返す。"""
+    """references/<name>.md の「## 判断定数」の表（| 名前 | 値 | 単位 |）を {名前: 値} で返す。"""
     if name in _values:
         return _values[name]
     out, in_section = {}, False
@@ -135,9 +135,9 @@ def frontmatter_metadata(text):
 
 
 def judgment_frontmatter(text):
-    """判断ファイルの先頭の frontmatter を {最上位のキー: {ID: {キー: 値}}} で返す。無ければ None。
+    """理由のファイルの先頭の frontmatter を {最上位のキー: {ID: {キー: 値}}} で返す。無ければ None。
 
-    判断ファイルの frontmatter は、出典を `sources:` → `  S1:` → `    name: "..."` の決まった形で持つ。
+    理由のファイルの frontmatter は、出典を `sources:` → `  S1:` → `    name: "..."` の決まった形で持つ。
     YAMLの全体は読まず、この形だけを標準ライブラリで読む。
     """
     if not text.startswith("---\n"):
@@ -172,6 +172,25 @@ def problem(out, path, msg):
 def judgment_files(m):
     files = need(m, "ファイル")
     return {p: t for p, t in files.items() if p.startswith("references/") and p.endswith(".md")}
+
+
+def reason_files(m):
+    files = need(m, "ファイル")
+    return {p: t for p, t in files.items() if p.startswith("reason/") and p.endswith(".md")}
+
+
+def reason_path(path):
+    """references/<判断>.md の理由のファイルのパス（reason/<判断>.reason.md）。"""
+    return "reason/" + path.split("/", 1)[1][:-len(".md")] + ".reason.md"
+
+
+def parts(text, title):
+    """「## title」の中の「### 見出し」ごとの本文を {見出し: 本文} で返す。"""
+    out = {}
+    for part in re.split(r"^### ", section(text, title), flags=re.M)[1:]:
+        head, _, body = part.partition("\n")
+        out[head.strip()] = body.strip()
+    return out
 
 
 def common_shape(m, out, kind, chapter_key, meta_key, rule_count, rules):

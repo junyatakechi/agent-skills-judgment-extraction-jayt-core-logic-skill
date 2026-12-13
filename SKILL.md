@@ -2,9 +2,9 @@
 name: agent-skills-judgment-extraction-jayt-core-logic-skill
 description: "文脈: 人の判断を切り出すAgent Skillsの設計。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.49.2"
+  skill-version: "0.50.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
-  design-version: "7.1.1"
+  design-version: "8.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
 ---
 
@@ -25,9 +25,9 @@ metadata:
 | description | description を書くとき、何をどの形で書くか | [description.md](references/description.md) | — | — |
 | SKILL.md に入れる文 | SKILL.md に文を足すとき、入れるか、どの定型文を写し、frontmatter に何を書くか | [skill-md-sentences.md](references/skill-md-sentences.md) | `skill-kinds.md` | — |
 | 判断ファイルの形 | 判断ファイルを書く・直すとき、章をどう並べ、答え方・判断定数・未決・求める材料をどう書くか | [judgment-file.md](references/judgment-file.md) | `value-placement.md` | ○ |
-| 理由の書き方 | 判断ファイルに理由を書くとき、種類をどう選び、文末の印をどう付けるか | [reasons.md](references/reasons.md) | — | ○ |
-| 出典の書き方 | 判断ファイルに知見の出典を書くとき、frontmatter に何をどう書き、理由からどう指すか | [sources.md](references/sources.md) | `reasons.md` | ○ |
-| 出典のバージョン違い | 判断ファイルに出典を足すとき、同じ資料の別のバージョンがすでに定義されていたら、何を確かめ、IDをどうするか | [impl-source-versions.md](references/impl-source-versions.md) | `sources.md` | ○ |
+| 理由の書き方 | 理由を書く・直すとき、どのファイルにどの形で書き、答え方とどう対応させ、種類をどう選び、文末の印をどう付けるか | [reasons.md](references/reasons.md) | — | ○ |
+| 出典の書き方 | 理由のファイルに知見の出典を書くとき、frontmatter に何をどう書き、理由からどう指すか | [sources.md](references/sources.md) | `reasons.md` | ○ |
+| 出典のバージョン違い | 理由のファイルに出典を足すとき、同じ資料の別のバージョンがすでに定義されていたら、何を確かめ、IDをどうするか | [impl-source-versions.md](references/impl-source-versions.md) | `sources.md` | ○ |
 | ロジックスキルの型 | ロジックスキルの SKILL.md を書くとき、どの章を置き、索引をどう書くか | [logic-skill-shape.md](references/logic-skill-shape.md) | `judgment-file.md` | ○ |
 | 判断に使う道具の作り方 | `judge.py` を作る・直すとき、呼び方・失敗の返し方・判断定数の読み方をどうするか | [judge-tool.md](references/judge-tool.md) | `tool-kinds.md`・`value-placement.md` | — |
 | ロジックスキルに書かないもの | ロジックスキルに書くとき、何を書かないか | [logic-exclusions.md](references/logic-exclusions.md) | `value-placement.md` | — |
@@ -37,8 +37,8 @@ metadata:
 | 依存の宣言とバージョン | 依存するスキルを書くとき・判断ファイルを変えたとき、バージョンの範囲とバージョンをどう上げるか | [dependencies.md](references/dependencies.md) | — | — |
 | 取り決めファイル | 取り決めファイルを書くとき、何を書き、判断ファイルとどう分けるか | [conventions.md](references/conventions.md) | `value-placement.md` | — |
 | 旧形式からの移し替え | 旧形式の判断ファイルや SKILL.md を今の型に移すとき、型に無い項目をどこへ移すか | [impl-legacy-migration.md](references/impl-legacy-migration.md) | `judgment-file.md`・`impl-procedure-copies.md`・`app-skill-shape.md` | ○ |
-| 判断ファイルの細かな書き方 | 判断ファイルを書くとき、実測の印の欠け・未決のIDの区切り・ほかの理由を指す項目・リンクをどう書くか | [impl-judgment-details.md](references/impl-judgment-details.md) | `reasons.md` | ○ |
-| 答え方を言い直す理由 | 判断ファイルに理由を書くとき、答え方を言い直しただけの文をどう見分け、どう短くするか | [impl-reason-restatement.md](references/impl-reason-restatement.md) | `reasons.md` | — |
+| 判断ファイルの細かな書き方 | 判断ファイルと理由のファイルを書くとき、実測の印の欠け・未決のIDの区切り・ほかの理由を指す項目・リンクをどう書くか | [impl-judgment-details.md](references/impl-judgment-details.md) | `reasons.md` | ○ |
+| 答え方を言い直す理由 | 理由のファイルに理由を書くとき、答え方を言い直しただけの文をどう見分け、どう短くするか | [impl-reason-restatement.md](references/impl-reason-restatement.md) | `reasons.md` | — |
 | 例に使う値 | 求める材料の形・README の頼み方・計算の例を書くとき、どの値を使うか | [impl-example-values.md](references/impl-example-values.md) | `logic-exclusions.md` | ○ |
 | 設定の不足の判断 | 一般的な業務知識のスキルを作る・直すとき、設定の不足の判断を足すか | [impl-missing-setup.md](references/impl-missing-setup.md) | `tool-kinds.md` | — |
 | 形だけ直したときのバージョン | 中身を変えずに形だけを直したとき、バージョンをどう上げるか | [impl-version-bump.md](references/impl-version-bump.md) | `dependencies.md` | — |
@@ -64,5 +64,5 @@ metadata:
 1. このスキルは判断を答えるだけで、判断の対象もデータも持たない。対象の値は、材料の写しとして受け取る。データを取りに行かず、保存もせず、IDも受け取らない。
 2. 答える範囲は、聞きたい事を索引の「扱うこと」と照らして決める。索引の「依存する判断」にある判断を、先に出す。
 3. 判断ファイルの「求める材料」がそろわなければ答えない。計算がある判断は、`uv run <skill-dir>/scripts/judge.py <判断> <材料.json>` で計算する。<判断> は `references/` のファイル名。依存する判断の材料も、一緒に渡す。
-4. 答えは、指定された形にそろえ、理由と組にして返す。
+4. 答えは、指定された形にそろえ、当てはめた答え方と組にして返す。理由のファイル（`reason/<判断>.reason.md`）は、当てはめるときは読まず、判断を足す・直すときと、指示者に理由を聞かれたときだけ読む。
 5. 中核判断は、判断ファイルで答えられなければ、一般論で答えず「判断が無い」と返す。「未決」に当たったら、未決であることと、決めるまでの暫定の扱いを含める。一般的な業務知識は、判断ファイルに無いことを一般知識で補ってよい。

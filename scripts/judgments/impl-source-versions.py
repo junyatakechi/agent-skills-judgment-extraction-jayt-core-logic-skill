@@ -1,11 +1,11 @@
 """出典のバージョン違い（references/impl-source-versions.md）の計算。"""
-from _common import judgment_files, judgment_frontmatter, problem, val
+from _common import judgment_frontmatter, problem, reason_files, val
 
 
 def judge(m):
     out = []
     top = val("sources", "出典を置くキー")
-    for path, text in sorted(judgment_files(m).items()):
+    for path, text in sorted(reason_files(m).items()):
         seen = {}
         for sid, src in ((judgment_frontmatter(text) or {}).get(top, {}) or {}).items():
             key = (src.get("name"), src.get("url"), src.get("version"))

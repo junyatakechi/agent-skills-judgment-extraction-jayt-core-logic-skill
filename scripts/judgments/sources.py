@@ -1,7 +1,7 @@
 """出典の書き方（references/sources.md）の計算。"""
 import re
 
-from _common import judgment_files, judgment_frontmatter, problem, strip_inline, val, words
+from _common import judgment_frontmatter, problem, reason_files, strip_inline, val, words
 
 
 def judge(m):
@@ -9,8 +9,16 @@ def judge(m):
     top = val("sources", "出典を置くキー")
     src_keys = words("sources", "出典のキー")
     must = words("sources", "省かない出典のキー")
-    for path, text in sorted(judgment_files(m).items()):
-        sources = (judgment_frontmatter(text) or {}).get(top, {})
+    for path, text in sorted(reason_files(m).items()):
+        fm = judgment_frontmatter(text)
+        if text.startswith("---\n") and fm is None:
+            problem(out, path, "frontmatter が閉じていない")
+        extra = [k for k in fm or {} if k != top]
+        if extra:
+            problem(out, path, f"frontmatter に、決まりの外のキー「{'・'.join(extra)}」がある")
+        sources = (fm or {}).get(top, {})
+        if fm is not None and not sources:
+            problem(out, path, "frontmatter に出典が無い。出典が無ければ frontmatter を置かない")
         used = set()
         for ref in re.findall(r"（出典：([^）]*)）", strip_inline(text)):
             ref = ref.strip()

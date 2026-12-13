@@ -2,7 +2,7 @@
 import posixpath
 import re
 
-from _common import judgment_files, need, problem, section, strip_inline, val, words
+from _common import judgment_files, need, problem, reason_files, section, strip_inline, val, words
 
 
 def judge(m):
@@ -16,7 +16,8 @@ def judge(m):
             hit = re.match(r"^- (U\d+)(.?)", line.strip())
             if hit and hit.group(2) != sep:
                 problem(out, path, f"未決 {hit.group(1)} のIDの後ろが「{sep}」でない")
-        for line in section(text, "答え方と理由").splitlines():
+    for path, text in sorted(reason_files(m).items()):
+        for line in section(text, "答え方の理由").splitlines():
             line = line.strip()
             if typed.match(line) and line.endswith(ending):
                 problem(out, path, f"ほかの理由を指すだけの項目に種類が付いている: {line[:40]}")

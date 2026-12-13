@@ -38,8 +38,8 @@ def judge(m):
         problem(out, "SKILL.md", "手順の中に表がある")
 
     # 答え方2：判断先の答え方を、手順に書き直さない
-    answers = {p: strip_inline(section(t, "答え方と理由")) for p, t in (m.get("判断先のファイル") or {}).items()}
-    answers.update({p: strip_inline(section(t, "答え方と理由")) for p, t in files.items()
+    answers = {p: strip_inline(section(t, "答え方")) for p, t in (m.get("判断先のファイル") or {}).items()}
+    answers.update({p: strip_inline(section(t, "答え方")) for p, t in files.items()
                     if p.startswith("references/") and p.endswith(".md")})
     for s in _sentences(steps):
         hint = HINT.match(s)
