@@ -16,7 +16,7 @@
 
 ### 2. フォルダと章を、種類ごとの型で置く
 
-フォルダは、`SKILL.md`・`README.md`・`LICENSE`・`references/<判断>.md`・`reason/<判断>.reason.md`・`scripts/` で構成する。SKILL.md は、frontmatter のあとに、種類ごとの章をこの順で `#` の見出しにして書く。本文全体のタイトルと、目的の章は置かない。
+フォルダは、`SKILL.md`・`README.md`・`references/<判断>.md`・`reason/<判断>.reason.md`・`scripts/` で構成する。SKILL.md は、frontmatter のあとに、種類ごとの章をこの順で `#` の見出しにして書く。本文全体のタイトルと、目的の章は置かない。
 
 | 種類 | 章 | frontmatter の metadata |
 |---|---|---|
@@ -60,11 +60,11 @@
 | 材料 | 種類 | 必須 | 形 | 無いとき |
 |---|---|---|---|---|
 | `種類` | 対象の値 | ○ | `"core-logic"`/`"generic-logic"`。スキルの種類 | 判断できない |
-| `ファイル` | 対象の値 | ○ | `{"SKILL.md": "<本文>", "README.md": "<本文>", "references/weight-trend.md": "<本文>"}`。スキルのファイルのパスと本文。LICENSE は中身が空の文字列でよい | 判断できない |
+| `ファイル` | 対象の値 | ○ | `{"SKILL.md": "<本文>", "README.md": "<本文>", "references/weight-trend.md": "<本文>"}`。スキルのファイルのパスと本文 | 判断できない |
 
 ## 計算
 
-`judge.py logic-skill-shape` が、frontmatter の metadata のキー・章の並び・定型文が「SKILL.md に入れる文」の定型文と同じか・【索引の列】・索引とファイルの1対1・依存する判断がファイル名で書かれ references/ にあるか・求める材料の別の判断のリンクの表示がファイル名で、そのファイルが依存する判断に載っているか・README の章・LICENSE の有無を確かめ、`{"問題": [{"ファイル", "内容"}]}` を返す。扱うことの書き方が合っているかは計算しない（AIエージェントが当てはめる）。
+`judge.py logic-skill-shape` が、frontmatter の metadata のキー・章の並び・定型文が「SKILL.md に入れる文」の定型文と同じか・【索引の列】・索引とファイルの1対1・依存する判断がファイル名で書かれ references/ にあるか・求める材料の別の判断のリンクの表示がファイル名で、そのファイルが依存する判断に載っているか・README の章を確かめ、`{"問題": [{"ファイル", "内容"}]}` を返す。扱うことの書き方が合っているかは計算しない（AIエージェントが当てはめる）。
 
 ## 道具
 

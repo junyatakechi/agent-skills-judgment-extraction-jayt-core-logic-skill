@@ -198,9 +198,8 @@ def common_shape(m, out, kind, chapter_key, meta_key, rule_count, rules):
     skill = files.get("SKILL.md")
     if skill is None:
         raise MissingMaterial("ファイル.SKILL.md")
-    for f in ("README.md", "LICENSE"):
-        if f not in files:
-            problem(out, f, "無い")
+    if "README.md" not in files:
+        problem(out, "README.md", "無い")
     meta = frontmatter_metadata(skill)
     want_meta = words(*meta_key)
     if meta is None:
