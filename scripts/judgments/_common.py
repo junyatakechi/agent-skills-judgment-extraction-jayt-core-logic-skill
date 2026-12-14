@@ -176,12 +176,12 @@ def judgment_files(m):
 
 def reason_files(m):
     files = need(m, "ファイル")
-    return {p: t for p, t in files.items() if p.startswith("reason/") and p.endswith(".md")}
+    return {p: t for p, t in files.items() if p.startswith("reasons/") and p.endswith(".md")}
 
 
 def reason_path(path):
-    """references/<判断>.md の理由のファイルのパス（reason/<判断>.reason.md）。"""
-    return "reason/" + path.split("/", 1)[1][:-len(".md")] + ".reason.md"
+    """references/<判断>.md の理由のファイルのパス（reasons/<判断>.reason.md）。"""
+    return "reasons/" + path.split("/", 1)[1][:-len(".md")] + ".reason.md"
 
 
 def parts(text, title):
