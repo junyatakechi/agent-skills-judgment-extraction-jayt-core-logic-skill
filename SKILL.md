@@ -2,7 +2,7 @@
 name: agent-skills-judgment-extraction-jayt-core-logic-skill
 description: "文脈: 人の判断を切り出すAgent Skillsの設計。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.54.1"
+  skill-version: "0.55.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -31,6 +31,7 @@ metadata:
 | ロジックスキルの型 | ロジックスキルの SKILL.md を書くとき、どの章を置き、索引をどう書くか | [logic-skill-shape.md](references/logic-skill-shape.md) | `judgment-file.md` | ○ |
 | 判断に使う道具の作り方 | `judge.py` を作る・直すとき、呼び方・失敗の返し方・判断定数の読み方をどうするか | [judge-tool.md](references/judge-tool.md) | `tool-kinds.md`・`value-placement.md` | — |
 | ロジックスキルに書かないもの | ロジックスキルに書くとき、何を書かないか | [logic-exclusions.md](references/logic-exclusions.md) | `value-placement.md` | — |
+| モデルに任せる判断 | 判断を切り出すとき・答え方を直すとき、AIエージェントのモデルの能力に任せることを、判断としてスキルに書くか | [impl-model-judgment.md](references/impl-model-judgment.md) | — | — |
 | ロジックスキルとアプリの境目 | ロジックスキルの判断ファイルを書く・見直すとき、アプリケーションスキルに置くべき決まりが混ざっていないかを、どう見分け、どこへ移すか | [impl-logic-app-boundary.md](references/impl-logic-app-boundary.md) | `logic-exclusions.md`・`conventions.md`・`dependencies.md` | — |
 | アプリケーションスキルの型 | アプリケーションスキルの SKILL.md を書くとき、どの章を置き、目的・要求・打ち手をどう書くか | [app-skill-shape.md](references/app-skill-shape.md) | — | ○ |
 | 5つの表 | 委任表・まだ切り出していない判断の表・参照表・依頼表・取り決めの表を書くとき、列とIDと見出しをどう書くか | [app-tables.md](references/app-tables.md) | `judgment-migration.md` | — |
