@@ -2,7 +2,7 @@
 name: agent-skills-judgment-extraction-jayt-core-logic-skill
 description: "文脈: 人の判断を切り出すAgent Skillsの設計。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.55.3"
+  skill-version: "0.56.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -53,6 +53,7 @@ metadata:
 | 答え方の削除 | 判断ファイルの答え方を1つ消すように頼まれたとき、消すか、「〜しない」に置き換えるか、番号をどうするか | [impl-answer-removal.md](references/impl-answer-removal.md) | `judgment-file.md` | — |
 | 使われなくなった .env のキー | スキルを直して `.env` のキーを使わなくなったとき、そのキーをどうするか | [impl-unused-env-keys.md](references/impl-unused-env-keys.md) | `value-placement.md` | — |
 | .env のキーの付け方と読み方 | スキルの設定値を `.env` に置くとき、キーにどう名前を付け、スクリプトがどう読み、値をどう漏らさないか | [impl-env-keys.md](references/impl-env-keys.md) | `value-placement.md` | — |
+| アプリケーションスキルの環境ごとの分け方 | ある環境で使っているアプリケーションスキルを、別の環境（別のチームなど）でも使いたいとき、1つを共有するか環境ごとに分けるか、分けるときに何を変えるか | [impl-app-skill-environment.md](references/impl-app-skill-environment.md) | `skill-kinds.md` | — |
 | 導入先ごとに変わるファイル | アプリケーションスキルが、導入先ごとに中身が変わるファイル（入れるものの一覧・設定ファイル・指示のファイルなど）を扱うとき、スキルの中と導入先のどちらに置き、どう読むか | [impl-host-project-files.md](references/impl-host-project-files.md) | `value-placement.md` | — |
 | 書き替えたあとの確かめ方 | スキルを作った・直したあと、何で確かめるか | [impl-verification.md](references/impl-verification.md) | `impl-reason-restatement.md`・`impl-db-values.md`・`impl-logic-app-boundary.md` | — |
 | 手順の写し | アプリケーションスキルの手順を書く・直すとき、表と判断の答えの写しをどう見つけ、どう直すか | [impl-procedure-copies.md](references/impl-procedure-copies.md) | `app-skill-shape.md`・`skill-kinds.md` | ○ |
